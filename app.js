@@ -296,7 +296,7 @@ const actions = {
 };
 /* 동기화 설정 창 */
 const NEW_REPO = `https://github.com/new?name=${REPO}&visibility=private`;
-const NEW_KEY = 'https://github.com/settings/personal-access-tokens/new?name=meomureum&expires_in=366&contents=write';
+const NEW_KEY = 'https://github.com/settings/personal-access-tokens/new?name=meomureum&expires_in=none&contents=write';
 const link = (href, text) => `<a class="btn" href="${href}" target="_blank" rel="noreferrer">${text}</a>`;
 
 function syncSheet() {
@@ -308,9 +308,10 @@ function syncSheet() {
      ${backupButton}`);
   sheet('기기 동기화',
     `<p class="sub">내 GitHub의 비공개 보관함에 저장해서 휴대폰과 아이패드의 기록을 맞춰요. 처음 한 번만 하면 돼요.</p>
+     <p>${link('./guide.html#sync', '그림 순서로 자세히 보기')}</p>
      <p><b>이미 열쇠가 있다면</b> 3번에 붙여 넣기만 하세요.</p>
      <p>1. 비공개(Private) 보관함 만들기<br>${link(NEW_REPO, '보관함 만들기')}</p>
-     <p>2. 열쇠 만들기: <b>Only select repositories</b>에서 <b>${REPO}</b>를 고르고 <b>Generate token</b><br>${link(NEW_KEY, '열쇠 만들기')}</p>
+     <p>2. 열쇠 만들기: <b>Only select repositories</b>에서 <b>${REPO}</b>를 고르고, <b>Expiration</b>이 <b>No expiration</b>인지 확인한 뒤 <b>Generate token</b><br>${link(NEW_KEY, '열쇠 만들기')}</p>
      <label>3. 열쇠 붙여 넣기<input id="syncKey" type="password" autocomplete="off" placeholder="github_pat_..."></label>
      <p class="sub" id="syncState"></p>
      <button type="button" class="main" data-act="connect">연결하기</button>

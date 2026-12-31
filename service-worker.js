@@ -1,6 +1,6 @@
 // 온라인이면 항상 새 파일, 오프라인이면 저장해 둔 파일
 const PREFIX = 'meomureum:';
-const CACHE = PREFIX + 'v2';
+const CACHE = PREFIX + 'v3';
 const SHELL = ['./', './index.html', './style.css', './app.js', './sync.js', './manifest.webmanifest', './icons/icon-192.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {

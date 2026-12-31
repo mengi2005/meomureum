@@ -1,0 +1,27 @@
+*{box-sizing:border-box}
+:root{--bg:#f5f3f9;--card:#fff;--ink:#2b293a;--sub:#6f6b83;--line:#e3dfee;--accent:#564793;--soft:#ebe7f6;--warn:#a93d55;--warnbg:#fbeaee;--tip:#2c6b4f;--tipbg:#e8f4ee}
+html{scroll-behavior:smooth;scroll-padding-top:12px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;-webkit-text-size-adjust:100%;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:620px;margin:0 auto;padding:26px 18px 70px}
+.hero{text-align:center}.hero img{width:84px;height:84px;border-radius:20px}
+h1{font-size:1.6rem;margin:10px 0 2px}h2{font-size:1.25rem;margin:36px 0 10px;color:var(--accent)}h3{font-size:1.05rem;margin:0 0 6px}
+.sub{color:var(--sub);font-size:.93rem}
+.card{background:var(--card);border-radius:18px;padding:16px;margin-top:12px}
+.card p{margin:6px 0}ol,ul{padding-left:22px;margin:6px 0}li{margin-bottom:6px}
+.num{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;min-width:26px;text-align:center;font-weight:700;margin-right:8px;font-size:.9rem}
+.btn{display:block;text-align:center;background:var(--accent);color:#fff;border-radius:14px;padding:13px;margin:10px 0 2px;text-decoration:none;font-weight:700}
+.btn.s{background:var(--soft);color:var(--accent)}
+b.k{background:var(--soft);border-radius:6px;padding:0 6px;white-space:nowrap}
+.tip,.warn{border-radius:12px;padding:10px 12px;margin-top:10px;font-size:.93rem}
+.tip{background:var(--tipbg);color:var(--tip)}.warn{background:var(--warnbg);color:var(--warn)}
+nav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:14px}
+nav a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 13px;text-decoration:none;color:var(--ink);font-size:.92rem}
+details{background:var(--card);border-radius:14px;padding:4px 16px;margin-top:8px}summary{padding:10px 0;font-weight:700;cursor:pointer}
+a{color:var(--accent)}
+.os{display:flex;gap:6px;background:var(--soft);padding:4px;border-radius:14px;margin-top:16px}
+.os button{flex:1;border:0;background:transparent;border-radius:11px;padding:10px;font:inherit;font-weight:700;color:var(--sub)}
+.os button.on{background:var(--card);color:var(--accent)}
+body.ios .and,body.and .ios{display:none!important}
+figure{margin:14px auto 0;max-width:280px}figure img{width:100%;display:block;border-radius:22px;border:5px solid var(--ink)}
+figcaption{text-align:center;color:var(--sub);font-size:.85rem;margin-top:6px}
+footer{text-align:center;color:var(--sub);font-size:.85rem;margin-top:36px}
